@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Profile Card",
+  "description": "A high-performance 3D tilt profile card featuring holographic shine effects and smooth cursor-tracking glows.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

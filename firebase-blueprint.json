@@ -1,0 +1,21 @@
+{
+  "collections": {
+    "cards": {
+      "fields": {
+        "avatarUrl": "string",
+        "isCutout": "boolean",
+        "name": "string",
+        "handle": "string",
+        "address": "string",
+        "timestamp": "timestamp"
+      },
+      "indexes": [
+        {
+          "fields": [
+            { "fieldPath": "timestamp", "order": "DESCENDING" }
+          ]
+        }
+      ]
+    }
+  }
+}
